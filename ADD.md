@@ -4,7 +4,7 @@ SJA (acronym for Social Justice Articles) is an app that searches the internet f
 
 # Audience
 
-Hopefully, SJA could be for everyone; however, the main target is social activists, who typically are in or right out of college.
+Hopefully, SJA could be for everyone; however, the main target is social activists, who typically are in or right out of college. hey
 
 # Experience
 
