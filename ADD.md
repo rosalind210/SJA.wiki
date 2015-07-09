@@ -17,11 +17,11 @@ They should feel social justice rage while using the app.
 I hope this app kind of has the feel of StumbleUpon.
 
 # Technical
- ## External Services
+## External Services
 
 I will be customizing my own API, which will be the algorithm that searches the internet. And maybe using RSS or another reader.
 
- ## Screens
+## Screens
 
 First Screen/Home: A random article is displayed. There are two tab bars, one on the top and one on the bottom. The top tool bar has a hamburger button, which pulls over a screen that has the favorite button and a button for each issue. The bottom bar has a favoriting option in the form of a star (left), sharing option (right), and a paper plane icon, which when pressed presents a new random article.
 
@@ -35,42 +35,42 @@ Favorited issue: Presents a list of favorited articles in that issue. If an arti
 
 Favorited Article: Just like article page but with the star filled in.
 
- ## View/View Controllers/Classes
+##  View/View Controllers/Classes
 
 Random Article/Home View - display random article
 List of Articles view - display list of articles in issue (also used for favorited after issue chosen)
 Favorites view - display list of issues that articles have been favorited
 
- ## Data Models
+## Data Models
 RSS-type reader, internet-searching algorithm
 
 # MVP Milestones
- ## Week 3
+## Week 3
 - Finish mock ups: 1 day
 - Finish prototypes: 1 day
 - Start app: rest of week
 
- ## Week 4
+## Week 4
 - Set up auto layout screens for all pages: a day
 - Add favorite selected button: a day
 - Get hamburger screen working: a day
 - Work on algorithm to find articles: a week
 
- ## Week 5
+## Week 5
 - Finish algorithm, incorporate into app: a few days
 - Incorporate reader to present articles: 2 days
 - Add share option: a day
 - Test and edit: throughout week, hopefully
 
- ## Week 6
+## Week 6
 - Random button for main page: a day
 - Random button for categories: a day
 - Toolbar coloring: 1 day
 
- ## Week 7
+## Week 7
 - Add tutorial: 3 days
 - Test and edit
 
- ## Week 8
+## Week 8
 - Test and Edit
 - Finalize
