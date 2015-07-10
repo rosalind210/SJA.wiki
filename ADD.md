@@ -19,7 +19,8 @@ I hope this app kind of has the feel of StumbleUpon.
 # Technical
 ## External Services
 
-I will be customizing my own API, which will be the algorithm that searches the internet. And maybe using RSS or another reader.
+I will be customizing my own API, which will be the algorithm that searches the internet.
+I will probably use the WebKit SDK.
 
 ## Screens
 
