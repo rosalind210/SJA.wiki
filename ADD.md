@@ -20,7 +20,7 @@ I hope this app kind of has the feel of StumbleUpon.
 ## External Services
 
 I will be customizing my own API, which will be the algorithm that searches the internet.
-I will probably use the WebKit SDK.
+I will probably use the WebKit API in order to display the content of the article.
 
 ## Screens
 
