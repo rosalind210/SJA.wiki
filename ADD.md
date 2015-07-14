@@ -37,8 +37,8 @@ Favorited Article: Just like article page but with the star filled in.
 
 ##  View/View Controllers/Classes
 
-Top Bar view controller - hamburger menu
-   Top bar view controller for articles - favorite button (a star), share, hamburger menu
+UINavigationController - hamburger menu
+   UINavigationController for articles - favorite button (a star), share, hamburger menu
 
 Share menu view controller - brings down menu of sharing options (message, mail, facebook, twitter)
 
