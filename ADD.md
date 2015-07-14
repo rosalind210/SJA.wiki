@@ -42,7 +42,9 @@ Top Bar view controller - hamburger menu
 
 Share menu view controller - brings down menu of sharing options (message, mail, facebook, twitter)
 
-Hamburger Menu view controller - favorite option, (divider), list of issue categories, [maybe] (divider) about page
+Hamburger Menu view controller - favorite option, (divider), list of issue categories, (maybe) (divider) about page
+
+Table View controller - list the articles
 
 Random Article/Home View - display random article
 
