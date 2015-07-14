@@ -64,12 +64,10 @@ RSS, Parse (maybe?)
 ## Week 4
 - Find sources for articles: a day 
 - Set up auto layout screens for all pages: a day
-- Add favorite selected button: a day
 - Get hamburger screen working: a day
 - Work on algorithm to find articles: a week
 
 ## Week 5
-- Finish algorithm, incorporate into app: a few days
 - Incorporate reader to present articles: 2 days
 - Add share option: a day
 - Test and edit: throughout week, hopefully
