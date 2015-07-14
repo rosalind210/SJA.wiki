@@ -46,7 +46,7 @@ List of Articles view - display list of articles in issue (also used for favorit
 Favorites view - display list of issues that articles have been favorited
 
 ## Data Models
-RSS-type reader, internet-searching algorithm
+RSS, Parse (maybe?)
 
 # MVP Milestones
 ## Week 3
