@@ -39,10 +39,15 @@ Favorited Article: Just like article page but with the star filled in.
 
 Top Bar view controller - hamburger menu
    Top bar view controller for articles - favorite button (a star), share, hamburger menu
+
 Share menu view controller - brings down menu of sharing options (message, mail, facebook, twitter)
+
 Hamburger Menu view controller - favorite option, (divider), list of issue categories, [maybe] (divider) about page
+
 Random Article/Home View - display random article
+
 List of Articles view - display list of articles in issue (also used for favorited after issue chosen)
+
 Favorites view - display list of issues that articles have been favorited
 
 ## Data Models
