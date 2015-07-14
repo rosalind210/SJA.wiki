@@ -19,8 +19,7 @@ I hope this app kind of has the feel of StumbleUpon.
 # Technical
 ## External Services
 
-I will be customizing my own API, which will be the algorithm that searches the internet.
-I will probably use the WebKit API in order to display the content of the article.
+I will probably use the WebKit API and definitely use RSS to display the article.
 
 ## Screens
 
@@ -38,6 +37,10 @@ Favorited Article: Just like article page but with the star filled in.
 
 ##  View/View Controllers/Classes
 
+Top Bar view controller - hamburger menu
+   Top bar view controller for articles - favorite button (a star), share, hamburger menu
+Share menu view controller - brings down menu of sharing options (message, mail, facebook, twitter)
+Hamburger Menu view controller - favorite option, (divider), list of issue categories, [maybe] (divider) about page
 Random Article/Home View - display random article
 List of Articles view - display list of articles in issue (also used for favorited after issue chosen)
 Favorites view - display list of issues that articles have been favorited
@@ -52,6 +55,7 @@ RSS-type reader, internet-searching algorithm
 - Start app: rest of week
 
 ## Week 4
+- Find sources for articles: a day 
 - Set up auto layout screens for all pages: a day
 - Add favorite selected button: a day
 - Get hamburger screen working: a day
