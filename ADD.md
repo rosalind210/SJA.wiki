@@ -65,10 +65,11 @@ RSS, Parse (maybe?)
 - Find sources for articles: a day 
 - Set up auto layout screens for all pages: a day
 - Get hamburger screen working: a day
-- Work on algorithm to find articles: a week
+- Fill in topics to menu: a day
+- Incorporate RSS Feed: 2 days
 
 ## Week 5
-- Incorporate reader to present articles: 2 days
+- Attach topics to RSS: a day
 - Add share option: a day
 - Test and edit: throughout week, hopefully
 
