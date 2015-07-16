@@ -76,7 +76,6 @@ RSS, Parse (maybe?)
 ## Week 6
 - Random button for main page: a day
 - Random button for categories: a day
-- Toolbar coloring: 1 day
 
 ## Week 7
 - Add tutorial: 3 days
